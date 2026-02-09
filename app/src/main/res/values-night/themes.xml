@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Neon Dark Glass Theme for Night Mode -->
+    <style name="Theme.Afnonote" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/neon_accent_cyan</item>
+        <item name="colorPrimaryVariant">@color/neon_accent_purple</item>
+        <item name="colorOnPrimary">@color/neon_bg_primary</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/neon_accent_purple</item>
+        <item name="colorSecondaryVariant">@color/neon_accent_cyan</item>
+        <item name="colorOnSecondary">@color/neon_text_primary</item>
+        <!-- Background color. -->
+        <item name="android:windowBackground">@color/neon_bg_primary</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/neon_bg_secondary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/neon_bg_primary</item>
+    </style>
+</resources>

@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">AafnoNotes</string>
+    
+    <!-- Main Screen -->
+    <string name="home">Home</string>
+    <string name="folders">Folders</string>
+    <string name="memos">Memos</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Actions -->
+    <string name="capture_photo">Capture Photo</string>
+    <string name="import_images">Import Images</string>
+    <string name="import_pdf">Import PDF</string>
+    <string name="create_pdf">Create PDF</string>
+    <string name="create_folder">Create Folder</string>
+    <string name="create_memo">Create Memo</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="rearrange">Rearrange</string>
+    
+    <!-- Labels -->
+    <string name="folder_name">Folder Name</string>
+    <string name="pdf_name">PDF Name</string>
+    <string name="memo_title">Memo Title</string>
+    <string name="memo_content">Memo Content</string>
+    <string name="no_folders">No folders yet</string>
+    <string name="no_pdfs">No PDFs yet</string>
+    <string name="no_memos">No memos yet</string>
+    
+    <!-- Messages -->
+    <string name="pdf_created">PDF created successfully</string>
+    <string name="folder_created">Folder created</string>
+    <string name="memo_saved">Memo saved</string>
+    <string name="item_deleted">Item deleted</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="permission_required">Permission required</string>
+    
+    <!-- Highlights -->
+    <string name="highlight_yellow">Yellow</string>
+    <string name="highlight_green">Green</string>
+    <string name="highlight_blue">Blue</string>
+    <string name="highlight_pink">Pink</string>
+    <string name="no_highlight">No Highlight</string>
+</resources>

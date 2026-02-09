@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AafnoNotes Theme Colors -->
+    <color name="primary_green">#25F865</color>
+    <color name="primary_purple">#984EF2</color>
+    <color name="secondary_light_green">#6AFA96</color>
+    <color name="secondary_light_purple">#BF91F7</color>
+    <color name="background">#F9F9F9</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_on_color">#FFFFFF</color>
+    
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_medium">#9E9E9E</color>
+    
+    <!-- Highlight colors -->
+    <color name="highlight_yellow">#FFEB3B</color>
+    <color name="highlight_green">#8BC34A</color>
+    <color name="highlight_blue">#03A9F4</color>
+    <color name="highlight_pink">#E91E63</color>
+    
+    <!-- Neon Dark Glass Theme -->
+    <color name="neon_bg_primary">#0A0D14</color>
+    <color name="neon_bg_secondary">#0F1420</color>
+    <color name="neon_bg_overlay">#BF0A0D14</color>
+    <color name="neon_glass_bg">#1A2332</color>
+    <color name="neon_glass_border">#4000F0FF</color>
+    <color name="neon_text_primary">#EAF6FF</color>
+    <color name="neon_text_secondary">#9FB3C8</color>
+    <color name="neon_text_disabled">#5F6B7A</color>
+    <color name="neon_accent_cyan">#00F0FF</color>
+    <color name="neon_accent_purple">#7B61FF</color>
+    <color name="neon_success">#00FF9C</color>
+    <color name="neon_warning">#FFC857</color>
+    <color name="neon_error">#FF4D6D</color>
+    <color name="neon_button_hover">#1400F0FF</color>
+    <color name="neon_divider">#14FFFFFF</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="@string/home" />
+    
+    <item
+        android:id="@+id/nav_ai_chat"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="AI Chat" />
+    
+    <item
+        android:id="@+id/nav_folders"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="@string/folders" />
+    
+    <item
+        android:id="@+id/nav_memos"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/memos" />
+</menu>
